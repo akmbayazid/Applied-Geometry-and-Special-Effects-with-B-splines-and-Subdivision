@@ -1,0 +1,5 @@
+-DWIN32
+--compiler-flavor=msvc
+-o
+C:/AppliedGeometry/Project/BUILD/demo_DEBUG/hidmanager/moc_hidmanagertreemodel.cpp
+C:/AppliedGeometry/Project/qmldemo/hidmanager/hidmanagertreemodel.h

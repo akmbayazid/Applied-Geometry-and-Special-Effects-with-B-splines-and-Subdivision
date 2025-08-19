@@ -1,0 +1,5 @@
+-DWIN32
+--compiler-flavor=msvc
+-o
+C:/AppliedGeometry/Project/BUILD/demo_DEBUG/hidmanager/moc_defaulthidmanager.cpp
+C:/AppliedGeometry/Project/qmldemo/hidmanager/defaulthidmanager.h

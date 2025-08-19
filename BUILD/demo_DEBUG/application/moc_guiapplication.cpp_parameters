@@ -1,0 +1,5 @@
+-DWIN32
+--compiler-flavor=msvc
+-o
+C:/AppliedGeometry/Project/BUILD/demo_DEBUG/application/moc_guiapplication.cpp
+C:/AppliedGeometry/Project/qmldemo/application/guiapplication.h
